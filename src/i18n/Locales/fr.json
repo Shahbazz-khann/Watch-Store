@@ -1,0 +1,103 @@
+﻿{
+  "header": {
+    "phone": "+00123456789",
+    "promo": "Obtenez 50 % de réduction sur une sélection d'articles | Achetez maintenant",
+    "languagePlaceholder": "Fr",
+    "locationPlaceholder": "Lieu",
+    "languages": {
+      "english": "Anglais",
+      "french": "Français",
+      "arabic": "Arabe"
+    },
+    "locations": {
+      "pakistan": "Pakistan",
+      "newyork": "New York"
+    }
+  },
+  "navbar": {
+    "categories": "Catégories",
+    "deals": "Offres",
+    "whatsNew": "Nouveautés",
+    "delivery": "Livraison",
+    "searchPlaceholder": "Rechercher un produit",
+    "account": "Compte",
+    "cart": "Panier",
+    "categoryOptions": {
+      "shirts": "Chemises",
+      "kitchenItems": "Articles de cuisine",
+      "watches": "Montres",
+      "electronics": "Électronique"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "MONTRE EXCLUSIVE",
+      "title": "Collection",
+      "discountPrefix": "Jusqu'à",
+      "discountValue": "50 % de réduction",
+      "lineOne": "Styles intemporels. Qualité premium.",
+      "lineTwo": "Prix imbattables.",
+      "button": "Acheter maintenant",
+      "features": {
+        "authenticLineOne": "Produit",
+        "authenticLineTwo": "100 % authentique",
+        "deliveryLineOne": "Livraison rapide",
+        "deliveryLineTwo": "et gratuite",
+        "returnsLineOne": "Retours faciles",
+        "returnsLineTwo": "et remboursements"
+      }
+    },
+    "filters": {
+      "watchType": "Type de montre",
+      "price": "Prix",
+      "review": "Avis",
+      "color": "Couleur",
+      "material": "Matière",
+      "offer": "Offre",
+      "allFilters": "Tous les filtres",
+      "sortBy": "Trier par",
+      "watchOptions": {
+        "analog": "Analogique",
+        "chronograph": "Chronographe",
+        "digital": "Numérique",
+        "smartwatch": "Montre connectée"
+      }
+    },
+    "productsTitle": "Des montres pour vous !",
+    "addToCart": "Ajouter au panier",
+    "products": {
+      "classicLeatherWatch": {
+        "name": "Montre classique en cuir",
+        "description": "Bracelet en cuir marron avec cadran analogique poli"
+      },
+      "silverChronographWatch": {
+        "name": "Montre chronographe argentée",
+        "description": "Boîtier en acier inoxydable avec affichage multifonction"
+      },
+      "roseGoldMeshWatch": {
+        "name": "Montre maille or rose",
+        "description": "Design fin or rose avec bracelet maille ajustable"
+      },
+      "blackSteelDiverWatch": {
+        "name": "Montre de plongée acier noir",
+        "description": "Finition résistante à l'eau avec lunette noire affirmée"
+      },
+      "radoLuxuryGoldCoating": {
+        "name": "Rado luxe finition dorée",
+        "description": "Cadran blanc épuré pour une tenue habillée au quotidien"
+      },
+      "silverMeshWatch": {
+        "name": "Montre maille argentée",
+        "description": "Durable au quotidien avec acier inoxydable"
+      },
+      "smartFitnessWatch": {
+        "name": "Montre fitness connectée",
+        "description": "Suivi d'activité, cardiofréquencemètre et alertes"
+      },
+      "goldBraceletWatch": {
+        "name": "Montre bracelet doré",
+        "description": "Bracelet doré élégant avec détails de cadran premium"
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+﻿{
+  "header": {
+    "phone": "+00123456789",
+    "promo": "احصل على خصم 50٪ على منتجات مختارة | تسوق الآن",
+    "languagePlaceholder": "عربي",
+    "locationPlaceholder": "الموقع",
+    "languages": {
+      "english": "الإنجليزية",
+      "french": "الفرنسية",
+      "arabic": "العربية"
+    },
+    "locations": {
+      "pakistan": "باكستان",
+      "newyork": "نيويورك"
+    }
+  },
+  "navbar": {
+    "categories": "الفئات",
+    "deals": "العروض",
+    "whatsNew": "ما الجديد",
+    "delivery": "التوصيل",
+    "searchPlaceholder": "ابحث عن منتج",
+    "account": "الحساب",
+    "cart": "السلة",
+    "categoryOptions": {
+      "shirts": "قمصان",
+      "kitchenItems": "أدوات المطبخ",
+      "watches": "ساعات",
+      "electronics": "إلكترونيات"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "ساعة حصرية",
+      "title": "مجموعة",
+      "discountPrefix": "حتى",
+      "discountValue": "خصم 50٪",
+      "lineOne": "تصاميم خالدة. جودة فاخرة.",
+      "lineTwo": "أسعار لا تقاوم.",
+      "button": "تسوق الآن",
+      "features": {
+        "authenticLineOne": "منتج أصلي",
+        "authenticLineTwo": "100٪",
+        "deliveryLineOne": "توصيل سريع",
+        "deliveryLineTwo": "ومجاني",
+        "returnsLineOne": "إرجاع سهل",
+        "returnsLineTwo": "واسترداد الأموال"
+      }
+    },
+    "filters": {
+      "watchType": "نوع الساعة",
+      "price": "السعر",
+      "review": "التقييم",
+      "color": "اللون",
+      "material": "الخامة",
+      "offer": "العرض",
+      "allFilters": "كل الفلاتر",
+      "sortBy": "ترتيب حسب",
+      "watchOptions": {
+        "analog": "تناظرية",
+        "chronograph": "كرونوغراف",
+        "digital": "رقمية",
+        "smartwatch": "ساعة ذكية"
+      }
+    },
+    "productsTitle": "ساعات من أجلك!",
+    "addToCart": "أضف إلى السلة",
+    "products": {
+      "classicLeatherWatch": {
+        "name": "ساعة جلد كلاسيكية",
+        "description": "حزام جلدي بني مع ميناء تناظري مصقول"
+      },
+      "silverChronographWatch": {
+        "name": "ساعة كرونوغراف فضية",
+        "description": "هيكل من الستانلس ستيل مع عرض متعدد الوظائف"
+      },
+      "roseGoldMeshWatch": {
+        "name": "ساعة شبكية بلون الذهب الوردي",
+        "description": "تصميم نحيف بلون الذهب الوردي مع سوار شبكي قابل للتعديل"
+      },
+      "blackSteelDiverWatch": {
+        "name": "ساعة غوص فولاذية سوداء",
+        "description": "تشطيب مقاوم للماء مع إطار أسود جريء"
+      },
+      "radoLuxuryGoldCoating": {
+        "name": "ساعة رادو فاخرة بطلاء ذهبي",
+        "description": "ميناء أبيض أنيق مناسب للارتداء الرسمي اليومي"
+      },
+      "silverMeshWatch": {
+        "name": "ساعة شبكية فضية",
+        "description": "متينة للاستخدام اليومي مع فولاذ مقاوم للصدأ"
+      },
+      "smartFitnessWatch": {
+        "name": "ساعة لياقة ذكية",
+        "description": "تتبع النشاط ومراقبة نبض القلب والتنبيهات"
+      },
+      "goldBraceletWatch": {
+        "name": "ساعة بسوار ذهبي",
+        "description": "سوار ذهبي أنيق مع تفاصيل ميناء فاخرة"
+      }
+    }
+  }
+}

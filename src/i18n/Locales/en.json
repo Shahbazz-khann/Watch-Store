@@ -1,0 +1,103 @@
+﻿{
+  "header": {
+    "phone": "+00123456789",
+    "promo": "Get 50% Off on Selected Items | Shop Now",
+    "languagePlaceholder": "Eng",
+    "locationPlaceholder": "Location",
+    "languages": {
+      "english": "English",
+      "french": "French",
+      "arabic": "Arabic"
+    },
+    "locations": {
+      "pakistan": "Pakistan",
+      "newyork": "New York"
+    }
+  },
+  "navbar": {
+    "categories": "Categories",
+    "deals": "Deals",
+    "whatsNew": "What's New",
+    "delivery": "Delivery",
+    "searchPlaceholder": "Search Product",
+    "account": "Account",
+    "cart": "Cart",
+    "categoryOptions": {
+      "shirts": "Shirts",
+      "kitchenItems": "Kitchen Items",
+      "watches": "Watches",
+      "electronics": "Electronics"
+    }
+  },
+  "home": {
+    "hero": {
+      "eyebrow": "EXCLUSIVE WATCH",
+      "title": "Collection",
+      "discountPrefix": "Upto",
+      "discountValue": "50% Off",
+      "lineOne": "Timeless styles. Premium quality.",
+      "lineTwo": "Unbeatable Prices.",
+      "button": "Shop Now",
+      "features": {
+        "authenticLineOne": "100% Authentic",
+        "authenticLineTwo": "Product",
+        "deliveryLineOne": "Fast & Free",
+        "deliveryLineTwo": "Delivery",
+        "returnsLineOne": "Easy Returns",
+        "returnsLineTwo": "& Refunds"
+      }
+    },
+    "filters": {
+      "watchType": "Watch Type",
+      "price": "Price",
+      "review": "Review",
+      "color": "Color",
+      "material": "Material",
+      "offer": "Offer",
+      "allFilters": "All Filters",
+      "sortBy": "Sort by",
+      "watchOptions": {
+        "analog": "Analog",
+        "chronograph": "Chronograph",
+        "digital": "Digital",
+        "smartwatch": "Smart Watch"
+      }
+    },
+    "productsTitle": "Watches For You!",
+    "addToCart": "Add to Cart",
+    "products": {
+      "classicLeatherWatch": {
+        "name": "Classic Leather Watch",
+        "description": "Brown leather strap with polished analog dial"
+      },
+      "silverChronographWatch": {
+        "name": "Silver Chronograph Watch",
+        "description": "Stainless steel case with multi-function display"
+      },
+      "roseGoldMeshWatch": {
+        "name": "Rose Gold Mesh Watch",
+        "description": "Slim rose gold design with adjustable mesh band"
+      },
+      "blackSteelDiverWatch": {
+        "name": "Black Steel Diver Watch",
+        "description": "Water-resistant finish with bold black bezel"
+      },
+      "radoLuxuryGoldCoating": {
+        "name": "Rado Luxury Gold Coating",
+        "description": "Clean white dial made for everyday formal wear"
+      },
+      "silverMeshWatch": {
+        "name": "Silver Mesh Watch",
+        "description": "Durable life with stainless steel"
+      },
+      "smartFitnessWatch": {
+        "name": "Smart Fitness Watch",
+        "description": "Activity tracking, heart-rate monitor, and alerts"
+      },
+      "goldBraceletWatch": {
+        "name": "Gold Bracelet Watch",
+        "description": "Elegant gold-tone bracelet with premium dial detail"
+      }
+    }
+  }
+}
